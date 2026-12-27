@@ -26,3 +26,11 @@ def get_character_groups(use_lower, use_upper, use_numbers, use_symbols):
     if use_symbols:
         groups.append(SYMBOLS)
     return groups
+
+def generate_password(LENGTH=DEFAULT_LENGTH, use_lower=True, use_upper=True, use_numbers=True, use_symbols=True):
+    groups = get_character_groups(use_lower, use_upper, use_numbers, use_symbols)
+    pull="".join(groups)
+    password = ""
+    for i in range(LENGTH):
+        password += secrets.choice(pull)
+    return password
