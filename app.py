@@ -1,9 +1,9 @@
 import secrets
 import string
-MIN_length = 8
-MAX_length = 16
-DEFULT_length = 16
-MAX_Score = 7
+MIN_LENGTH = 8
+MAX_LENGTH = 16
+DEFAULT_LENGTH = 16
+MAX_SCORE = 7
 SYMBOLS = "!@#$%^&*()_+-=[]{}|;:,.<>?/`~"
 
 SECURITY_TIPS =[
@@ -15,3 +15,14 @@ SECURITY_TIPS =[
     "avoid names, birthdays, or common words. Use a random combination of letters, numbers, and symbols.",
     "Change your passwords regularly, especially for sensitive accounts.",
 ]
+def get_character_groups(use_lower, use_upper, use_numbers, use_symbols):
+    groups = []
+    if use_lower:
+        groups.append(string.ascii_lowercase)
+    if use_upper:
+        groups.append(string.ascii_uppercase)
+    if use_numbers:
+        groups.append(string.digits)
+    if use_symbols:
+        groups.append(SYMBOLS)
+    return groups
