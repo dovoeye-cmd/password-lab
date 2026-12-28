@@ -43,3 +43,65 @@ elif text.islower():
     print("The text is LOWERCASE")
 else:
     print("The text contains mixed uppercase and lowercase letters")
+
+
+
+
+#for loop#
+for i in range(3):
+    print("Generating password...")
+
+
+    #while loop#
+    password = ""
+
+while password != "python123":
+    password = input("Enter your password: ")
+
+print("Access granted!")
+
+
+#Random liberary#
+import random
+
+number = random.randint(1, 10)
+
+print(number)
+
+#secrets liberary#
+import secrets
+import string
+
+password = ''.join(
+    secrets.choice(string.ascii_letters + string.digits)
+    for i in range(12)
+)
+
+print(password)
+
+#append#
+letters = []
+
+letters.append("H")
+letters.append("e")
+letters.append("l")
+letters.append("l")
+letters.append("o")
+
+print(letters)
+
+#join#
+letters = ["H", "e", "l", "l", "o"]
+
+word = "".join(letters)
+
+print(word)
+
+#secrets.SystemRandom().shuffle(my_list)#
+import secrets
+
+my_list = ["A", "B", "C", "D", "E"]
+
+secrets.SystemRandom().shuffle(my_list)
+
+print(my_list)
